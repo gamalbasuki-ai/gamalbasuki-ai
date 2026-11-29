@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Gamal 👋
 
-<!--
-**gamalbasuki-ai/gamalbasuki-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring Front-End Developer passionate about building websites and web applications.
 
-Here are some ideas to get you started:
+### 🌱 Currently Learning
+- HTML
+- CSS
+- JavaScript
+- Git and GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 My Goals
+- Build responsive websites.
+- Create user-friendly interfaces.
+- Improve my JavaScript skills.
+- Learn React.
+- Build practical front-end projects.
+
+### 📂 My Projects
+I'm currently building projects to practice and improve my front-end development skills. More projects will be added as I progress.
+
+### 📫 Connect with Me
+- GitHub: [@gamalbasuki-ai](https://github.com/gamalbasuki-ai)
